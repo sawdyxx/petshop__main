@@ -1,4 +1,4 @@
-import productsSampleText from './products sample?raw'
+import productsSampleText from "./products-sample.txt?raw";
 
 function normalizeText(value) {
   return value.replace(/\r/g, '')
