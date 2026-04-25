@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be_Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#dbd4c2",
+              "outline-variant": "#b2ada0",
+              "on-primary": "#fff0e8",
+              "surface-container-high": "#e9e2d1",
+              "on-error": "#ffefec",
+              "on-error-container": "#520c00",
+              "inverse-primary": "#fc8200",
+              "on-primary-container": "#3f1c00",
+              "surface-container-low": "#f7f0e1",
+              "primary-dim": "#7e3e00",
+              "error": "#b02500",
+              "primary": "#904800",
+              "on-secondary": "#eff2ff",
+              "secondary-dim": "#004e9d",
+              "on-tertiary-fixed-variant": "#006c28",
+              "secondary-container": "#bcd2ff",
+              "on-primary-fixed": "#010000",
+              "on-surface": "#312f25",
+              "on-primary-fixed-variant": "#4c2300",
+              "surface-container-highest": "#e4dccb",
+              "tertiary": "#006a27",
+              "error-container": "#f95630",
+              "tertiary-dim": "#005d21",
+              "on-secondary-container": "#00468e",
+              "surface-container": "#efe8d8",
+              "surface": "#fdf6e8",
+              "secondary-fixed": "#bcd2ff",
+              "secondary": "#005ab2",
+              "on-tertiary": "#cfffcd",
+              "surface-bright": "#fdf6e8",
+              "on-tertiary-fixed": "#004c1a",
+              "on-tertiary-container": "#006123",
+              "primary-fixed": "#fc8200",
+              "secondary-fixed-dim": "#a5c5ff",
+              "primary-container": "#fc8200",
+              "tertiary-fixed-dim": "#8bed95",
+              "inverse-surface": "#100e07",
+              "on-background": "#312f25",
+              "surface-container-lowest": "#ffffff",
+              "error-dim": "#b92902",
+              "surface-tint": "#904800",
+              "outline": "#7b766b",
+              "primary-fixed-dim": "#e87700",
+              "tertiary-fixed": "#99fba1",
+              "on-secondary-fixed-variant": "#004f9e",
+              "surface-variant": "#e4dccb",
+              "tertiary-container": "#99fba1",
+              "on-surface-variant": "#5f5b51",
+              "inverse-on-surface": "#a29c90",
+              "on-secondary-fixed": "#00336b",
+              "background": "#fdf6e8"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .organic-blob {
+            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+        }
+        .tonal-shift { transition: background-color 0.3s ease; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="sticky top-0 z-50 flex justify-between items-center px-8 py-4 max-w-7xl mx-auto bg-[#fdf6e8]/80 dark:bg-[#312f25]/80 backdrop-blur-md rounded-full mt-4 mx-4 shadow-[0px_10px_30px_rgba(49,47,37,0.06)]">
+<div class="text-2xl font-black text-[#904800] dark:text-[#fc8200] tracking-tighter font-headline">
+            ЗооРадость
+        </div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-headline font-bold text-base tracking-tight text-[#312f25] dark:text-[#fdf6e8] opacity-70 hover:scale-105 hover:text-[#FF8400] transition-transform duration-200" href="#">Магазин</a>
+<a class="font-headline font-bold text-base tracking-tight text-[#312f25] dark:text-[#fdf6e8] opacity-70 hover:scale-105 hover:text-[#FF8400] transition-transform duration-200" href="#">Для собак</a>
+<a class="font-headline font-bold text-base tracking-tight text-[#312f25] dark:text-[#fdf6e8] opacity-70 hover:scale-105 hover:text-[#FF8400] transition-transform duration-200" href="#">Для кошек</a>
+<a class="font-headline font-bold text-base tracking-tight text-[#312f25] dark:text-[#fdf6e8] opacity-70 hover:scale-105 hover:text-[#FF8400] transition-transform duration-200" href="#">Акции</a>
+<a class="font-headline font-bold text-base tracking-tight text-[#312f25] dark:text-[#fdf6e8] opacity-70 hover:scale-105 hover:text-[#FF8400] transition-transform duration-200" href="#">Блог</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-[#904800] dark:text-[#fc8200] hover:scale-105 transition-transform"><span class="material-symbols-outlined">favorite</span></button>
+<button class="p-2 text-[#904800] dark:text-[#fc8200] hover:scale-105 transition-transform"><span class="material-symbols-outlined">shopping_basket</span></button>
+<button class="p-2 text-[#904800] dark:text-[#fc8200] hover:scale-105 transition-transform"><span class="material-symbols-outlined">person</span></button>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-6">
+<!-- Hero Section -->
+<section class="mt-16 md:mt-24 mb-32 grid md:grid-cols-2 gap-12 items-center">
+<div class="space-y-8">
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold leading-[1.1] tracking-tighter text-on-surface">
+                    Мы любим ваших питомцев так же сильно, как и вы!
+                </h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-medium leading-relaxed max-w-xl">
+                    Создаем пространство, где каждый хвостик чувствует себя особенным, а каждый хозяин — спокойным.
+                </p>
+<div class="pt-4 flex gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-8 py-4 rounded-full font-bold text-lg hover:scale-105 transition-transform shadow-[0px_10px_30px_rgba(144,72,0,0.2)]">
+                        Познакомиться с нами
+                    </button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-64 h-64 bg-secondary-container opacity-30 rounded-full blur-3xl"></div>
+<div class="relative rounded-lg overflow-hidden aspect-[4/5] md:aspect-square">
+<img alt="Happy pet and staff" class="w-full h-full object-cover rounded-lg" data-alt="Cheerful pet shop employee smiling while holding a happy golden retriever puppy in a bright sunlit modern retail store environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7WbTbOsIMa0IZsvFNglzbHYbSs3tIlV1WaKNREAOumYxEADQa3Tg8Ynu2xKDP77OtQj1YbkAoXZ7Qnmh0mWaZVkQzW_ULYCsWbeewGFF5M-xjpMkVLs1fXsiRLI-FGUm9xSUxI3-ebJJ4Fa2mOWfX_l3bV0MSbIblQZS_gxrnd_65UepLkaMipzP_oU81WDOrAdowdDBu6KxvNNCTVFISfmBVbWA8PetqEv3Tpuw_suXcSkSRvPGZMIby70edI8P8UbRu17tYto59"/>
+</div>
+</div>
+</section>
+<!-- Our Story Section -->
+<section class="py-24 mb-32 bg-surface-container rounded-lg px-8 md:px-16 grid md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1 relative">
+<div class="organic-blob bg-primary-container w-full aspect-square overflow-hidden shadow-2xl">
+<img alt="Our history" class="w-full h-full object-cover" data-alt="Cozy interior of a boutique pet store with wooden shelves and warm lighting, capturing a boutique artisanal shopping atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFswLeP6_i4L7tGAHeKnpj9beKDW8CmdEAUEke2waV3C7R_b4VuZNw_cQ8t28EvdFvs4n0HYJQ26YdDK-Nz0yQcsFr_vNelP68HtOaSIxNuoZEEpgWU2kG2MhFBSjbaUCSOKYTquBYqEOWuWWklVhf-4YBgrUHI-klcB5Vhgxst_gbdg-mYvXyg10MLVmr-xiJLY31asvOOKlm9GAKSTtdPASaJH-ngFO9-8Lg--I60Z4Ld7NmJpMTOgHA-WN-5--twYFKRcGqQDQ3"/>
+</div>
+</div>
+<div class="order-1 md:order-2 space-y-6">
+<span class="inline-block py-1 px-4 bg-primary-container text-on-primary-container rounded-full text-sm font-bold tracking-widest uppercase">Наша История</span>
+<h2 class="font-headline text-4xl font-bold tracking-tight">Путь от одного спасенного котенка до лучшего магазина в городе.</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                    Все началось 10 лет назад в маленьком гараже. Наша основательница, Анна, не могла найти качественный корм для своего питомца и решила создать место, где качество стоит на первом месте. 
+                </p>
+<p class="text-lg text-on-surface-variant leading-relaxed">
+                    Сегодня "ЗооРадость" — это не просто магазин. Это сообщество любителей животных, которые верят, что каждый питомец заслуживает самого лучшего ухода, внимания и самых вкусных лакомств.
+                </p>
+</div>
+</section>
+<!-- Our Values Section -->
+<section class="mb-32">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight">Наши Ценности</h2>
+<p class="text-on-surface-variant text-lg max-w-2xl mx-auto">То, что заставляет наши сердца биться чаще каждый рабочий день.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Value 1 -->
+<div class="bg-surface-container-lowest p-10 rounded-lg space-y-4 hover:shadow-xl transition-shadow border-b-8 border-primary-container">
+<div class="w-16 h-16 rounded-2xl bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-4xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<h3 class="font-headline text-2xl font-bold">Любовь</h3>
+<p class="text-on-surface-variant leading-relaxed">Каждый гость для нас — родной. Мы относимся к вашим питомцам как к своим собственным.</p>
+</div>
+<!-- Value 2 -->
+<div class="bg-surface-container-lowest p-10 rounded-lg space-y-4 hover:shadow-xl transition-shadow border-b-8 border-secondary">
+<div class="w-16 h-16 rounded-2xl bg-secondary-container/30 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-4xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<h3 class="font-headline text-2xl font-bold">Качество</h3>
+<p class="text-on-surface-variant leading-relaxed">Только проверенные бренды и натуральные составы. Мы лично тестируем каждую новинку.</p>
+</div>
+<!-- Value 3 -->
+<div class="bg-surface-container-lowest p-10 rounded-lg space-y-4 hover:shadow-xl transition-shadow border-b-8 border-tertiary">
+<div class="w-16 h-16 rounded-2xl bg-tertiary-container/30 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-4xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<h3 class="font-headline text-2xl font-bold">Скорость</h3>
+<p class="text-on-surface-variant leading-relaxed">Ваш питомец не должен ждать. Доставляем заказы быстрее, чем виляет хвостик корги.</p>
+</div>
+<!-- Value 4 -->
+<div class="bg-surface-container-lowest p-10 rounded-lg space-y-4 hover:shadow-xl transition-shadow border-b-8 border-primary-dim">
+<div class="w-16 h-16 rounded-2xl bg-primary-container/20 flex items-center justify-center text-primary-dim">
+<span class="material-symbols-outlined text-4xl" data-weight="fill" style="font-variation-settings: 'FILL' 1;">support_agent</span>
+</div>
+<h3 class="font-headline text-2xl font-bold">Поддержка</h3>
+<p class="text-on-surface-variant leading-relaxed">Всегда на связи, чтобы помочь с выбором или просто обсудить характер вашего кота.</p>
+</div>
+</div>
+</section>
+<!-- Our Team Section -->
+<section class="mb-32">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight">Наша Команда</h2>
+<p class="text-on-surface-variant text-lg max-w-2xl mx-auto">Люди, которые делают мир хвостиков ярче.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+<div class="group">
+<div class="relative mb-6 inline-block">
+<div class="absolute inset-0 bg-primary-container rounded-full scale-105 opacity-0 group-hover:opacity-20 transition-opacity"></div>
+<img alt="Staff member" class="w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border-4 border-surface shadow-lg" data-alt="Close-up portrait of a friendly woman smiling warmly at the camera with a bright outdoor natural background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy5BDflBlrRaJ44zz-A9WqI8ufHlnpDxbFcHsrjFc4CPuzabbnJqfmGtKvDqs0U5bWqjpMlGrJbwTZ_0gAtXwY483IHEHVfueqoq7ktzmzvU6ag6KFbQ0t4QSeH0-sky6mqhgJyVlmkH2vh5bLglvrBcf060-k0anTl3Ix_oarV-CBWbx3wSTeRw1kGAPTtSkV-njip933xO7n_8GA3U6ACCzcdZH7IQLUW-rGfdqfOav48AuCDxlK1q88cQd3MnCoj8API_R2DLRm"/>
+</div>
+<h4 class="font-headline text-xl font-bold">Анна</h4>
+<p class="text-primary font-bold">Chief of Treats</p>
+</div>
+<div class="group">
+<div class="relative mb-6 inline-block">
+<div class="absolute inset-0 bg-secondary-container rounded-full scale-105 opacity-0 group-hover:opacity-20 transition-opacity"></div>
+<img alt="Staff member" class="w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border-4 border-surface shadow-lg" data-alt="Portrait of a kind-looking man with a gentle expression and stylish spectacles in a soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJ3G3_OI72_w8vQ_Of1VSUACaA-DtmFw2-dgwytfGiGY2uSOgOdAm23pXSZWCSaDho9GbGWiklipTP5oZFyk8AfIKlQMDElAUyOuO3caIVyHRBLAEKDqxi6fvkDL-RhJLg66ZRR4vdGw6SHYJ-k68R21-Xi1KGqSZZehaujNyMU2QxiygAYdNGSW4A6g3nADdk1vJOQDIs5JesjZhdARJogzfrmRPCLzKEtYxSnAJGPeA82mckQ2i4woYRDDGSAtOvBYJrUZwBHmvy"/>
+</div>
+<h4 class="font-headline text-xl font-bold">Максим</h4>
+<p class="text-secondary font-bold">Cat Whisperer</p>
+</div>
+<div class="group">
+<div class="relative mb-6 inline-block">
+<div class="absolute inset-0 bg-tertiary-container rounded-full scale-105 opacity-0 group-hover:opacity-20 transition-opacity"></div>
+<img alt="Staff member" class="w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border-4 border-surface shadow-lg" data-alt="Radiant young woman with a joyful smile wearing casual clothing, well-lit by soft morning window light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDojJYjgUAKcrZTOvHPckW-XXHzgN0JgCbSZAYoVHmPDjP_NFi07e7QZoCcxudp8nC5dTtB-jjxa7jM_UtTN3yqtpbpDcfDZ7IGZDp7BZGH-zMxWp2o42eYCXQgQe8gCTkds7cnLz6QfSR6oglDfhKMObXanCYFpjfLYRGh9kZKP9ZZWhVJLJckj3snQmpYB8O8EMcshEhg95y2FVfnVxoRQdMfTqRedBP9XBljg9EhCsPHpT7Cf3Cv7Ny4j7VsDKush6-Qnb_Tfjr"/>
+</div>
+<h4 class="font-headline text-xl font-bold">Мария</h4>
+<p class="text-tertiary font-bold">Happiness Manager</p>
+</div>
+<div class="group">
+<div class="relative mb-6 inline-block">
+<div class="absolute inset-0 bg-primary-container rounded-full scale-105 opacity-0 group-hover:opacity-20 transition-opacity"></div>
+<img alt="Staff member" class="w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border-4 border-surface shadow-lg" data-alt="Professional man with a friendly and approachable demeanor smiling confidently in a modern home office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSdU6L6CWezKg0hsb6JOUNN3xn2D_l__nFzjAvT6A4PiMt9qTcpYdBgoNLVhhJvqJPZ4d9I9xCT35Ug6nP2x3EvZL5mgMGOE5Wp6r5KF-mi_h8xQiBztcN_r0cDq4OWElEe8D8xV1G7S8I9I58ofg7YE--pygMp84h9sbAqEBFsV3_UYZGO23NYzkmuiktT8o8nPSZIZ-Po34loiHrmmUr_EBsHTTxYLPyXR-1pAgZ5Thi8Z-yIjMhBQPQEaeabXhHh8P7Dcxtc0tu"/>
+</div>
+<h4 class="font-headline text-xl font-bold">Дмитрий</h4>
+<p class="text-primary-dim font-bold">Dog Toy Expert</p>
+</div>
+</div>
+</section>
+<!-- CTA Banner -->
+<section class="mb-32">
+<div class="relative bg-primary-container rounded-lg p-12 md:p-20 overflow-hidden">
+<div class="absolute top-0 right-0 -mr-20 -mt-20 w-80 h-80 bg-surface opacity-10 rounded-full blur-3xl"></div>
+<div class="relative z-10 text-center space-y-8">
+<h2 class="font-headline text-4xl md:text-6xl font-black text-on-primary-container tracking-tighter">Вступай в нашу стаю!</h2>
+<p class="text-xl md:text-2xl text-on-primary-container/80 max-w-2xl mx-auto font-medium">
+                        Подпишитесь на наши новости и получайте эксклюзивные советы по уходу и скидки до 15% на первый заказ.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+<input class="w-full sm:w-80 px-8 py-4 rounded-full bg-surface-container-lowest border-none focus:ring-4 focus:ring-secondary/30 text-lg" placeholder="Ваш email" type="email"/>
+<button class="w-full sm:w-auto px-10 py-4 bg-inverse-surface text-surface rounded-full font-bold text-lg hover:scale-105 transition-transform">
+                            Присоединиться
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#efe8d8] dark:bg-[#1a1914] rounded-t-[3rem] mt-20 w-full py-12 px-10 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="text-xl font-bold text-[#904800] font-headline">ЗооРадость</div>
+<p class="font-['Be_Vietnam_Pro'] text-sm font-medium text-[#312f25] dark:text-[#fdf6e8] opacity-80">
+                © 2024 ЗооРадость. С любовью к вашим питомцам.
+            </p>
+</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-['Be_Vietnam_Pro'] text-sm font-medium text-[#312f25] dark:text-[#fdf6e8] opacity-80 hover:text-[#904800] dark:hover:text-[#fc8200] transition-colors" href="#">О нас</a>
+<a class="font-['Be_Vietnam_Pro'] text-sm font-medium text-[#312f25] dark:text-[#fdf6e8] opacity-80 hover:text-[#904800] dark:hover:text-[#fc8200] transition-colors" href="#">Доставка</a>
+<a class="font-['Be_Vietnam_Pro'] text-sm font-medium text-[#312f25] dark:text-[#fdf6e8] opacity-80 hover:text-[#904800] dark:hover:text-[#fc8200] transition-colors" href="#">Возврат</a>
+<a class="font-['Be_Vietnam_Pro'] text-sm font-medium text-[#312f25] dark:text-[#fdf6e8] opacity-80 hover:text-[#904800] dark:hover:text-[#fc8200] transition-colors" href="#">Контакты</a>
+<a class="font-['Be_Vietnam_Pro'] text-sm font-medium text-[#312f25] dark:text-[#fdf6e8] opacity-80 hover:text-[#904800] dark:hover:text-[#fc8200] transition-colors" href="#">Политика конфиденциальности</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary-container transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</footer>
+</body></html>

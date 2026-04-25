@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "error": "#b02500",
+              "on-background": "#312f25",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#f7f0e1",
+              "primary": "#904800",
+              "background": "#fdf6e8",
+              "surface-tint": "#904800",
+              "on-tertiary-fixed-variant": "#006c28",
+              "tertiary-dim": "#005d21",
+              "secondary-fixed-dim": "#a5c5ff",
+              "inverse-on-surface": "#a29c90",
+              "primary-container": "#fc8200",
+              "outline-variant": "#b2ada0",
+              "inverse-primary": "#fc8200",
+              "on-tertiary-fixed": "#004c1a",
+              "error-container": "#f95630",
+              "on-primary-fixed-variant": "#4c2300",
+              "primary-fixed": "#fc8200",
+              "surface-bright": "#fdf6e8",
+              "surface": "#fdf6e8",
+              "on-tertiary-container": "#006123",
+              "on-secondary-fixed": "#00336b",
+              "secondary-container": "#bcd2ff",
+              "on-error": "#ffefec",
+              "on-secondary-fixed-variant": "#004f9e",
+              "primary-dim": "#7e3e00",
+              "secondary-dim": "#004e9d",
+              "on-primary-container": "#3f1c00",
+              "on-primary": "#fff0e8",
+              "on-surface": "#312f25",
+              "on-error-container": "#520c00",
+              "tertiary-fixed-dim": "#8bed95",
+              "error-dim": "#b92902",
+              "on-secondary": "#eff2ff",
+              "tertiary-fixed": "#99fba1",
+              "surface-dim": "#dbd4c2",
+              "on-surface-variant": "#5f5b51",
+              "tertiary": "#006a27",
+              "secondary-fixed": "#bcd2ff",
+              "on-secondary-container": "#00468e",
+              "on-tertiary": "#cfffcd",
+              "secondary": "#005ab2",
+              "surface-container-high": "#e9e2d1",
+              "inverse-surface": "#100e07",
+              "surface-container": "#efe8d8",
+              "primary-fixed-dim": "#e87700",
+              "tertiary-container": "#99fba1",
+              "on-primary-fixed": "#010000",
+              "surface-container-highest": "#e4dccb",
+              "surface-variant": "#e4dccb",
+              "outline": "#7b766b"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-pill { font-variation-settings: 'FILL' 1; }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .organic-blob {
+            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md rounded-full mt-4 mx-auto max-w-7xl sticky top-4 z-50 tonal-shift bg-surface-container-low dark:bg-surface-container-high shadow-[0px_10px_30px_rgba(49,47,37,0.06)] flex justify-between items-center w-full px-8 py-3">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-black text-primary dark:text-primary-container italic font-headline">PawPalace</span>
+<div class="hidden md:flex items-center gap-6 font-headline text-sm font-bold tracking-tight">
+<a class="text-on-surface-variant dark:text-on-surface-dim hover:text-primary transition-colors hover:scale-105 transition-all duration-300" href="#">Каталог</a>
+<a class="text-on-surface-variant dark:text-on-surface-dim hover:text-primary transition-colors hover:scale-105 transition-all duration-300" href="#">О нас</a>
+<a class="text-on-surface-variant dark:text-on-surface-dim hover:text-primary transition-colors hover:scale-105 transition-all duration-300" href="#">Контакты</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center bg-surface-container-highest rounded-full px-4 py-2 gap-2">
+<span class="material-symbols-outlined text-outline" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-32 font-medium" placeholder="Найти лакомства..." type="text"/>
+</div>
+<button class="hover:scale-110 transition-all p-2 rounded-full hover:bg-surface-container-highest">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+</button>
+<button class="hover:scale-110 transition-all p-2 rounded-full hover:bg-surface-container-highest relative">
+<span class="material-symbols-outlined text-primary" data-icon="shopping_cart">shopping_cart</span>
+<span class="absolute top-0 right-0 bg-primary-container text-on-primary-container text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">2</span>
+</button>
+<img alt="Аватар пользователя" class="w-10 h-10 rounded-full border-2 border-primary-container/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd78AYV_OuXRJrf1Zk6j5S-uPVS8ElnK_tGWsh08ktDhUnfDwa4V43zqjD0cPLWpBGXg07-OjlTYYtsTwpmG81e7UWjEIsYh6IqCEQ0v1TvnwzhHIhelOl4NzlZ9j8pzKYPJ4Qx3Mb00fcO6_18kBSw6X_dLcrKSgQGtkqquySz4YUzDtdA3vFS3zgmztyc-VPvMUsv3qP2QFuLPdzbSICZd1bNsJ1vP1HHu1zV15rnVYDyN2cJ_PrkC2t2b-PyWwyBB39JevPVeW6"/>
+</div>
+</nav>
+<main class="max-w-7xl mx-auto px-6 py-12 md:py-20">
+<div class="mb-12">
+<h1 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight text-on-surface mb-2">Ваша корзина</h1>
+<p class="text-on-surface-variant font-medium">У вас 2 товара для вашего пушистого друга.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
+<!-- Cart List -->
+<div class="lg:col-span-2 space-y-6">
+<!-- Item 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 flex flex-col sm:flex-row items-center gap-6 group hover:shadow-[0px_10px_30px_rgba(49,47,37,0.04)] transition-all">
+<div class="relative w-32 h-32 flex-shrink-0">
+<div class="absolute inset-0 organic-blob bg-secondary-container/30 group-hover:scale-110 transition-transform duration-500"></div>
+<img alt="Эргономичная шлейка синего цвета" class="relative z-10 w-full h-full object-contain p-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkivEoD4eH75DacEaZD4cV_GiKgTrbTV__0zt5yY6t55j95Svi9gGUXCe80Dr3y2OH8kWE0UEXIOTihNXX2SCpqgP79qiQfrUz_OYtRgY6929hwkY63Q6z5C7YgPROv8-ZbgtZTvWqiDgovd_nokdQ5Uri3b0FlAY0swEkYXrIjEDqA2nVnBKhHuJlhoGRo2Odc7KK-35xLCEIvtHg5UTg-WcbC_7haqXiU0bLOVUImkJOv6bDdL5dEm8bYFuOG4wf_ex56QfkJzx7"/>
+</div>
+<div class="flex-grow text-center sm:text-left">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+<h3 class="font-headline text-xl font-bold text-on-surface">Эргономичная шлейка "Облачная прогулка"</h3>
+<span class="text-primary font-black text-lg">$45.00</span>
+</div>
+<div class="flex items-center justify-center sm:justify-start gap-2 mb-4">
+<span class="w-2 h-2 rounded-full bg-[#6BCB77]"></span>
+<span class="text-[#006c28] text-xs font-bold uppercase tracking-wider">В наличии</span>
+</div>
+<div class="flex items-center justify-center sm:justify-start gap-6">
+<div class="flex items-center bg-surface-container rounded-full px-3 py-1 gap-4">
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="remove">remove</span>
+</button>
+<span class="font-headline font-bold text-on-surface">1</span>
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+<button class="group/trash flex items-center gap-1 text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-xl group-hover/trash:animate-bounce" data-icon="delete">delete</span>
+<span class="text-xs font-bold uppercase tracking-widest">Удалить</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 flex flex-col sm:flex-row items-center gap-6 group hover:shadow-[0px_10px_30px_rgba(49,47,37,0.04)] transition-all">
+<div class="relative w-32 h-32 flex-shrink-0">
+<div class="absolute inset-0 organic-blob bg-tertiary-container/30 group-hover:scale-110 transition-transform duration-500" style="border-radius: 40% 60% 70% 30% / 50% 70% 30% 50%"></div>
+<img alt="Интерактивная бамбуковая кормушка-пазл" class="relative z-10 w-full h-full object-contain p-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYKUDiwRZMscJbfp8UcETjtGpgSC-Y9djhJV47eyCE06_MckSdUPBS55-eXp7rYiSkDuaREGG4XyUDm5oaTFuEA9yd2fphd_EBZPG1P3xhOXOn3MeuLhutRIJeW8zu0PDFhUPjmxLfHsC0duMcd8P7o392PosEBZd_-as0jE9VgD5vqI1nF6oKdVcWmgGtC3dIiOEO7GqF2Lbvl3jDrnbO-_c42F5dLdDMe1TpqQgD2IfBTLTSBNDSYAwGQkoOAr4WQ66e4pWzlAWu"/>
+</div>
+<div class="flex-grow text-center sm:text-left">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+<h3 class="font-headline text-xl font-bold text-on-surface">Бамбуковая кормушка-пазл</h3>
+<span class="text-primary font-black text-lg">$28.50</span>
+</div>
+<div class="flex items-center justify-center sm:justify-start gap-2 mb-4">
+<span class="w-2 h-2 rounded-full bg-[#6BCB77]"></span>
+<span class="text-[#006c28] text-xs font-bold uppercase tracking-wider">В наличии</span>
+</div>
+<div class="flex items-center justify-center sm:justify-start gap-6">
+<div class="flex items-center bg-surface-container rounded-full px-3 py-1 gap-4">
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="remove">remove</span>
+</button>
+<span class="font-headline font-bold text-on-surface">1</span>
+<button class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+</button>
+</div>
+<button class="group/trash flex items-center gap-1 text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-xl group-hover/trash:animate-bounce" data-icon="delete">delete</span>
+<span class="text-xs font-bold uppercase tracking-widest">Удалить</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Promo Code -->
+<div class="pt-4">
+<div class="bg-surface-container-low rounded-xl p-4 flex flex-col sm:flex-row items-center gap-4">
+<div class="relative flex-grow w-full">
+<input class="w-full bg-surface-container-lowest border-none rounded-full px-6 py-3 font-medium text-sm focus:ring-2 focus:ring-secondary/20" placeholder="Введите промокод" type="text"/>
+</div>
+<button class="w-full sm:w-auto bg-on-surface text-surface rounded-full px-8 py-3 text-sm font-bold hover:bg-primary transition-all whitespace-nowrap">
+                        Применить код
+                    </button>
+</div>
+</div>
+</div>
+<!-- Summary Sidebar -->
+<aside class="sticky top-32">
+<div class="bg-[#FFF8EA] rounded-xl p-8 shadow-sm">
+<h2 class="font-headline text-2xl font-extrabold mb-6">Итого</h2>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-medium">Сумма</span>
+<span class="font-bold text-on-surface">$73.50</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-medium">Доставка</span>
+<span class="font-bold text-[#006c28]">БЕСПЛАТНО</span>
+</div>
+<div class="bg-tertiary-container/20 rounded-lg p-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-lg" data-icon="sparkles">colors_spark</span>
+<p class="text-xs font-bold text-tertiary uppercase tracking-tight">Бесплатная доставка для счастливых питомцев!</p>
+</div>
+</div>
+<div class="pt-6 border-t border-on-surface/5 mb-8">
+<div class="flex justify-between items-center mb-1">
+<span class="font-headline text-lg font-bold">Всего</span>
+<span class="font-headline text-3xl font-black text-primary">$73.50</span>
+</div>
+<p class="text-[10px] text-on-surface-variant text-right uppercase tracking-widest">Налоги рассчитываются при оформлении</p>
+</div>
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-on-primary rounded-full py-5 px-6 font-headline text-lg font-extrabold shadow-lg hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-3">
+                    Перейти к оформлению 🐾
+                </button>
+<div class="mt-8 flex justify-center items-center gap-4 opacity-40">
+<span class="material-symbols-outlined" data-icon="credit_card">credit_card</span>
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+</div>
+</div>
+</aside>
+</div>
+<!-- Cross-Sell Section -->
+<section class="mt-32">
+<div class="flex items-center justify-between mb-8">
+<h2 class="font-headline text-2xl md:text-3xl font-extrabold">Не забудьте вкусняшку!</h2>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:bg-primary-container/20 transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex overflow-x-auto pb-8 gap-6 no-scrollbar snap-x">
+<!-- Treat Card 1 -->
+<div class="min-w-[280px] bg-surface-container-low rounded-xl p-4 snap-start group hover:bg-surface-container-lowest transition-colors">
+<div class="relative aspect-square mb-4 rounded-lg overflow-hidden bg-white flex items-center justify-center p-6">
+<img alt="Органическое лакомство с лососем" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmaefMEwN4iAkyVWbzsFCAfQzpaLIgoFus1uwA9lnLf6L73NU1RLSGkv_VHqO5bPmhVqaj1vidNVtCKliQ0PudCk_Ch-JgcOLVQ_F_fJerAPbI954ABLJczOHsQBmHso8btbp3mBjcghpWG_5jkBH2nO7NAfmnHzsMdw_QWJD_Ys_im2O9ZD2s90ft4ubpcb9e8UFzEtoxg17EKM9R-xi4bczKKKEVdxDuI05-ZNkF_iopSMCDiESnH7cvLxzY-qpHFmruMZxE02f8"/>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-on-surface">Кусочки лосося (Organic)</h4>
+<span class="font-black text-primary">$12.00</span>
+</div>
+<p class="text-xs text-on-surface-variant font-medium">Без зерна, много белка</p>
+<button class="w-full mt-4 bg-secondary-container text-on-secondary-container font-bold py-2 rounded-full text-sm hover:bg-secondary hover:text-on-secondary transition-all">
+                        В корзину
+                    </button>
+</div>
+</div>
+<!-- Treat Card 2 -->
+<div class="min-w-[280px] bg-surface-container-low rounded-xl p-4 snap-start group hover:bg-surface-container-lowest transition-colors">
+<div class="relative aspect-square mb-4 rounded-lg overflow-hidden bg-white flex items-center justify-center p-6">
+<img alt="Плюшевая пищащая косточка" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcBQq8KCOTOAcq9c1trwIOJSgTYlxivFJPEtcxN66catHDpS3LBIFXhObBgcY-V_gR8J5Z8f_u8Eln27nXNmwkSyJv58Zx361FlRhCxyCsJAv2zMWgfsvv5Jdrxq1-ln757v15cJdKtsDka5buXzHkyWkXrrmefka3P4StDoTe6F0C-OpBk0pSn3vbHL12INJ34D6IcaTJ-8Sb_n-QZ7Te_E8OOpIR9LdXEIXX1Kb5w-_zIxzdmBgyZBP3S2bXBtnF_y_wOulgpFZ0"/>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-on-surface">Золотая пищащая кость</h4>
+<span class="font-black text-primary">$8.50</span>
+</div>
+<p class="text-xs text-on-surface-variant font-medium">Прочный плюш</p>
+<button class="w-full mt-4 bg-secondary-container text-on-secondary-container font-bold py-2 rounded-full text-sm hover:bg-secondary hover:text-on-secondary transition-all">
+                        В корзину
+                    </button>
+</div>
+</div>
+<!-- Treat Card 3 -->
+<div class="min-w-[280px] bg-surface-container-low rounded-xl p-4 snap-start group hover:bg-surface-container-lowest transition-colors">
+<div class="relative aspect-square mb-4 rounded-lg overflow-hidden bg-white flex items-center justify-center p-6">
+<img alt="Каучуковый прыгучий мяч" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuMb2H74w_VVtqffYkjK6lQ4fFvO-HJsA1AxCxqkduFYOIqyv80CsiYBRuDnGQHUWn2JNp0Be9fvHYVdWtcrj0YIWDr8TjF-AfswkwQy_tIkqsiMXSyVMNw_n90U1tHZ0yPQgZ7ZNbSlaxIZpIrZCW8WNf-a38EnXSo4BcqRDv4xDjmuNVH7Uu_tfPb8vIZYhO-OvV9FT7_StOcG4ZoWE7TM7NwnCdNj35imAky8Gk2vPg0sz4mmgj-ZwWVkuwYfKrMOTNw85Ug8sC"/>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-on-surface">Мяч "Супер-прыжок"</h4>
+<span class="font-black text-primary">$15.00</span>
+</div>
+<p class="text-xs text-on-surface-variant font-medium">Для активных грызунов</p>
+<button class="w-full mt-4 bg-secondary-container text-on-secondary-container font-bold py-2 rounded-full text-sm hover:bg-secondary hover:text-on-secondary transition-all">
+                        В корзину
+                    </button>
+</div>
+</div>
+<!-- Treat Card 4 -->
+<div class="min-w-[280px] bg-surface-container-low rounded-xl p-4 snap-start group hover:bg-surface-container-lowest transition-colors">
+<div class="relative aspect-square mb-4 rounded-lg overflow-hidden bg-white flex items-center justify-center p-6">
+<img alt="Дентальные палочки для собак" class="w-full h-full object-contain group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDIi3aWVRJRPy-xocwbLYUrn3mxyIsDK5ngtoVRUiH041Vmen30cB7tCoqphtAxDQSOIANUA3OUacgGY7k3U7KlimUlFksf-Onv5UwJybqdGofIkCVK9-HO3_IeCMOKXJzjYiAySgrNFkoeWuQ4aVyLfdusgQXKOknsjuXAJ8nDUFrvssXT-I-irswo29659nXC75W8KbbQKa2KJ1Iu3BOqInFNygx1SGDmh7ELh7P6g0DPF3YDQAfEPS8EOoYFwCO7Nh2LZX6x-PE"/>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-on-surface">Свежее дыхание</h4>
+<span class="font-black text-primary">$18.90</span>
+</div>
+<p class="text-xs text-on-surface-variant font-medium">Ежедневный уход</p>
+<button class="w-full mt-4 bg-secondary-container text-on-secondary-container font-bold py-2 rounded-full text-sm hover:bg-secondary hover:text-on-secondary transition-all">
+                        В корзину
+                    </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container dark:bg-surface-container-low rounded-t-[3rem] w-full mt-20 flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 tonal-shift no-border flat no-shadows">
+<div class="flex flex-col gap-4 max-w-sm">
+<span class="text-xl font-bold text-on-surface dark:text-on-surface-variant font-headline">PawPalace</span>
+<p class="font-be-vietnam text-body-sm leading-relaxed text-on-surface-variant">© 2024 PawPalace. Сделано с любовью для ваших пушистых друзей.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+<a class="text-on-surface-variant hover:text-primary transition-transform hover:translate-x-1 font-be-vietnam text-body-sm" href="#">Политика конфиденциальности</a>
+<a class="text-on-surface-variant hover:text-primary transition-transform hover:translate-x-1 font-be-vietnam text-body-sm" href="#">Информация о доставке</a>
+<a class="text-on-surface-variant hover:text-primary transition-transform hover:translate-x-1 font-be-vietnam text-body-sm" href="#">Возвраты</a>
+<a class="text-on-surface-variant hover:text-primary transition-transform hover:translate-x-1 font-be-vietnam text-body-sm" href="#">Частые вопросы (FAQ)</a>
+</div>
+<div class="flex gap-4">
+<button class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center hover:scale-110 transition-all">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="public">public</span>
+</button>
+<button class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center hover:scale-110 transition-all">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="mail">mail</span>
+</button>
+</div>
+</footer>
+</body></html>
